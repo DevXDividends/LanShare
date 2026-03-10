@@ -1,1 +1,16 @@
-{"trusted": ["DEE01C4E", "F34BB00B", "F59F8781", "7C2D2C71", "5F26BBAB", "A2B494CC", "446B375D", "D517D4B1", "6FE06FA0", "52AD19D3"], "blocked": []}
+{
+    "trusted": [
+        "F59F8781",
+        "4CB02161",
+        "A2B494CC",
+        "6FE06FA0",
+        "5F26BBAB",
+        "52AD19D3",
+        "7C2D2C71",
+        "DEE01C4E",
+        "446B375D",
+        "F34BB00B",
+        "D517D4B1"
+    ],
+    "blocked": []
+}
