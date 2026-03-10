@@ -1,0 +1,10 @@
+backend/__pycache__/
+
+backend/discovery/
+
+backend/signaling/
+
+backend/venv/
+
+frontend/node_modules
+
