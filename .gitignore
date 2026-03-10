@@ -1,10 +1,16 @@
-backend/__pycache__/
+# Python cache
+__pycache__/
+*.pyc
 
-backend/discovery/
-
-backend/signaling/
-
+# virtual environment
+venv/
 backend/venv/
 
-frontend/node_modules
+# node modules
+frontend/node_modules/
 
+# environment files
+.env
+
+# OS junk
+.DS_Store
